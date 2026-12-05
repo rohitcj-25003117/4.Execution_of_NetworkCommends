@@ -29,43 +29,13 @@ This commands includes
 ## Output
 
 netstat
+<img width="1250" height="798" alt="image" src="https://github.com/user-attachments/assets/2bf91c6a-abba-43c2-a9da-f02d5d7dc21d" />
+<img width="284" height="701" alt="image" src="https://github.com/user-attachments/assets/6bea4fd8-537f-43c7-a197-10603f2b39f9" />
+<img width="436" height="724" alt="image" src="https://github.com/user-attachments/assets/caf86c83-dcec-40f4-8c04-49a8690331fd" />
+<img width="292" height="731" alt="image" src="https://github.com/user-attachments/assets/4667c83e-6aed-4a64-8a11-0023223ff7d6" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-25 103049" src="https://github.com/user-attachments/assets/f876d3e6-153b-4c63-80ea-a4e235372c8c" />
-ipconfig
 
-<img width="1917" height="1076" alt="Screenshot 2026-11-25 103417" src="https://github.com/user-attachments/assets/c9df3e18-1a10-42e9-b70c-f17d184dabc6" />
 
-ping
-
-<img width="1917" height="702" alt="Screenshot 2026-11-25 103549" src="https://github.com/user-attachments/assets/1ed0c972-1c8c-4557-bf04-835fbf76d95e" />
-
-tracert
-
-<img width="1917" height="385" alt="Screenshot 2026-11-25 103908" src="https://github.com/user-attachments/assets/fba4b990-ab45-4dee-ad21-00214c5ea363" />
-
-nslookup
-
-<img width="1917" height="921" alt="Screenshot 2026-11-25 104434" src="https://github.com/user-attachments/assets/b5fdf78a-561a-4113-8f4a-1c6dc0c68e57" />
-
-getmac
-
-<img width="827" height="243" alt="Screenshot 2026-11-25 104950" src="https://github.com/user-attachments/assets/603f324c-83e6-4d2a-a9cb-ec836acebcb6" />
-
-hostname
-
-<img width="377" height="115" alt="Screenshot 2026-11-25 105118" src="https://github.com/user-attachments/assets/4a3e8d17-6a17-4706-a960-f5e43594af4d" />
-
-nbtstat
-
-<img width="975" height="662" alt="Screenshot 2026-11-25 105252" src="https://github.com/user-attachments/assets/10fc4388-526b-4edd-a974-6bee9a17c0a0" />
-
-arp
-
-<img width="951" height="937" alt="Screenshot 2026-11-25 105348" src="https://github.com/user-attachments/assets/4ff552d3-113b-42fe-ba95-04518f2169a2" />
-
-systeminfo
-
-<img width="1917" height="1018" alt="Screenshot 2026-11-25 105503" src="https://github.com/user-attachments/assets/c86d5d4c-b450-41af-b44b-23e2c2dca231" />
 
 
 ## Result
